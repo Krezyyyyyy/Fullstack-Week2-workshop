@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #234e70;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+nav {
+    background-color: #16324f;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+main {
+    max-width: 1200px;
+    margin: 25px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 25px;
+}
+
+.content section,
+aside {
+    background-color: white;
+    padding: 22px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #234e70;
+    margin-bottom: 15px;
+}
+
+h3 {
+    margin: 12px 0 8px;
+    color: #16324f;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+figure {
+    margin-top: 18px;
+    text-align: center;
+}
+
+figure img {
+    width: 100%;
+    max-width: 600px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+figcaption {
+    color: #666;
+    margin-top: 8px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.gallery article,
+.resource article {
+    background-color: #f7f9fb;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #e1e7ed;
+}
+
+.gallery img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.resource {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.resource a {
+    display: inline-block;
+    color: #1769aa;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.resource a:hover {
+    text-decoration: underline;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+video {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+audio {
+    max-width: 100%;
+}
+
+aside {
+    align-self: start;
+}
+
+footer {
+    background-color: #16324f;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 25px;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 800px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    nav {
+        gap: 15px;
+    }
+
+    .gallery,
+    .resource {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+}
